@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* App-specific tweaks */
+audio::-webkit-media-controls-panel {
+  background: rgba(255, 255, 255, 0.9);
+}
+iframe { color-scheme: light; }

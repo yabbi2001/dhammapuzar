@@ -1,0 +1,194 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Pyidaungsu", "Padauk", "Inter", system-ui, sans-serif;
+  --color-terracotta-600: #059669;
+  --color-terracotta-500: #10b981;
+  --color-emerald-500: #059669;
+  --color-emerald-600: #047857;
+  --color-sage-50: #f0fdf4;
+  --color-sage-100: #dcfce7;
+  --color-amber-gold: #b9790b;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html, body, #root {
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: #1f2937;
+  background-color: #faf9f6;
+  background-image:
+    radial-gradient(1100px 650px at 50% 0%, rgba(245, 158, 11, 0.08), transparent 70%),
+    radial-gradient(900px 500px at 15% 40%, rgba(16, 185, 129, 0.04), transparent 65%),
+    radial-gradient(900px 500px at 85% 70%, rgba(217, 119, 6, 0.05), transparent 65%);
+  font-size: 1.125rem;
+  line-height: 1.95;
+}
+
+.gold-nav {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  border-bottom: 1px solid rgba(217, 119, 6, 0.15);
+  box-shadow: 0 10px 30px -15px rgba(90, 70, 35, 0.15);
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #5a4623 0%, #855811 50%, #b9790b 100%);
+}
+
+.gold-card {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(217, 119, 6, 0.18);
+  box-shadow: 0 16px 36px -12px rgba(90, 70, 35, 0.12);
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, #855811 0%, #b9790b 100%);
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 10px 25px -8px rgba(185, 121, 11, 0.5);
+  transition: all 0.2s ease;
+}
+.btn-gold:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+.bg-soft {
+  background-image:
+    radial-gradient(900px 500px at 15% -10%, rgba(249, 115, 22, 0.08), transparent 65%),
+    radial-gradient(800px 450px at 90% 0%, rgba(16, 185, 129, 0.06), transparent 65%),
+    radial-gradient(1100px 600px at 50% 110%, rgba(59, 130, 246, 0.04), transparent 75%);
+  background-attachment: fixed;
+}
+
+.glass-nav {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(16px) saturate(165%);
+  -webkit-backdrop-filter: blur(16px) saturate(165%);
+  border-bottom: 1px solid rgba(226, 232, 240, 0.7);
+  box-shadow: 0 10px 40px -20px rgba(15, 23, 42, 0.35);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(16px) saturate(160%);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 25px 50px -25px rgba(15, 23, 42, 0.2), 0 15px 40px -30px rgba(15, 23, 42, 0.15);
+}
+
+.glass-pill {
+  background: rgba(255, 255, 255, 0.66);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  box-shadow: 0 20px 40px -25px rgba(15, 23, 42, 0.25);
+}
+
+.input-glass {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(203, 213, 225, 0.8);
+  box-shadow: 0 12px 30px -18px rgba(15, 23, 42, 0.3);
+}
+.input-glass::placeholder {
+  color: rgba(71, 85, 105, 0.7);
+}
+.input-glass:focus {
+  outline: none;
+  border-color: rgba(5, 150, 105, 0.6);
+  box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.12);
+}
+
+.btn-terracotta {
+  background: linear-gradient(135deg, #059669, #10b981);
+  color: #f0fdf4;
+  font-weight: 700;
+  box-shadow: 0 14px 35px -14px rgba(5, 150, 105, 0.85);
+}
+.btn-terracotta:hover {
+  filter: brightness(1.05);
+}
+
+.btn-emerald {
+  background: linear-gradient(135deg, #059669, #10b981);
+  color: #f0fdf4;
+  font-weight: 700;
+  box-shadow: 0 14px 35px -14px rgba(5, 150, 105, 0.85);
+}
+.btn-emerald:hover {
+  filter: brightness(1.05);
+}
+
+.btn-ghost-light {
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(203, 213, 225, 0.9);
+  color: #1f2937;
+  box-shadow: 0 12px 30px -18px rgba(15, 23, 42, 0.3);
+}
+.btn-ghost-light:hover {
+  background: rgba(255, 255, 255, 0.92);
+}
+
+.badge-ghost {
+  background: rgba(255, 255, 255, 0.76);
+  border: 1px solid rgba(203, 213, 225, 0.9);
+  color: #334155;
+}
+
+.link-terracotta {
+  color: #059669;
+  font-weight: 600;
+}
+.link-terracotta:hover {
+  color: #047857;
+}
+
+.scroll-thin::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+.scroll-thin::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.45);
+  border-radius: 9999px;
+}
+
+.line-clamp-1 {
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.animate-float-slow {
+  animation: float-slow 9s ease-in-out infinite;
+}
+@keyframes float-slow {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
